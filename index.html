@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title id="pageTitle">Baja Wheels – Scooter & E-Bike Rental</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- External CSS -->
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- HEADER WITH LOGO -->
+<header class="main-header">
+  <img src="logo.jpg" alt="Baja Wheels Logo" class="logo">
+</header>
+
+
+<!-- HERO SECTION -->
+<section class="hero">
+
+  <h1 data-i18n="header_line1">
+    The Friendly Way to Tour La Paz
+  </h1>
+
+  <div class="hero-subtitle" data-i18n="header_line2">
+    Modern Mobility for Modern Explorers
+  </div>
+
+  <p class="hero-text" data-i18n="hero_text">
+    Enjoy a powerful premium vehicle paired with personalized service and attention to detail.
+  </p>
+
+</section>
+
+
+<!-- IMAGE -->
+<section class="image-section">
+  <div class="image-container">
+    <img src="Holzschilder.jpg" alt="La Paz Signs">
+  </div>
+</section>
+
+<!-- BOUTIQUE TEXT -->
+<section class="boutique">
+  <h2 data-i18n="boutique_title"></h2>
+
+  <div class="boutique-text" data-i18n="boutique_text"></div>
+</section>
+
+
+<!-- VEHICLE TITLE -->
+<section class="vehicle-title">
+  <h2 data-i18n="vehicle_question"></h2>
+</section>
+
+
+<!-- VEHICLE CARDS -->
+<section class="vehicle-section">
+  <div id="vehicleSelection" class="cards">
+
+    <!-- SCOOTER -->
+    <div class="modern-card">
+      <img src="Roue_Y2.jpeg" alt="Roue Y2 eScooter" class="card-image">
+
+      <div class="card-content">
+        <h3 data-i18n="scooter_title"></h3>
+        <p data-i18n="scooter_desc"></p>
+
+        <ul class="specs">
+          <li>1000 W</li>
+          <li>max. 55 km/h / 34 mph</li>
+          <li>3 speed levels</li>
+          <li>up to 45 km / 28 mi autonomy</li>
+        </ul>
+
+        <button 
+          type="button"
+          onclick="selectVehicle('scooter','scooter.jpeg')" 
+          data-i18n="btn_select">
+          Select
+        </button>
+
+      </div>
+    </div>
+
+
+    <!-- EBIKE -->
+    <div class="modern-card">
+      <img src="Roue_Baja.jpeg" alt="Roue Baja eBike" class="card-image">
+
+      <div class="card-content">
+        <h3 data-i18n="ebike_title"></h3>
+        <p data-i18n="ebike_desc"></p>
+
+        <ul class="specs">
+          <li>750 W</li>
+          <li>max. 45 km/h / 28 mph</li>
+          <li>3 electric speed levels</li>
+          <li>7 speed Shimano system</li>
+        </ul>
+
+        <button 
+          type="button"
+          onclick="selectVehicle('ebike','ebike.jpeg')" 
+          data-i18n="btn_select">
+          Select
+        </button>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- BOOKING SECTION -->
+<section class="booking-section">
+  <div id="bookingSection" class="booking-container hidden">
+
+      
+
+    <!-- VEHICLE IMAGE -->
+    <img id="formVehicleImage" class="form-vehicle-image" src="" alt="Vehicle">
+
+    <!-- PRICE LIST TITLE -->
+    <h3 id="priceListTitle" class="price-title" data-i18n="price_list_title"></h3>
+
+    <!-- PRICE LIST -->
+    <div id="priceList" class="price-list"></div>
+
+    <!-- FORM START -->
+    <h2 id="vehicleTitle"></h2>
+
+    <label data-i18n="label_name"></label>
+    <input type="text" id="customerName">
+
+    <label data-i18n="label_start"></label>
+    <input type="date" id="startDate">
+
+    <label data-i18n="label_end"></label>
+    <input type="date" id="endDate">
+
+    <label data-i18n="label_quantity"></label>
+    <input type="number" id="quantity" value="1" min="1">
+
+    <label data-i18n="label_delivery"></label>
+    <select id="deliveryZone"></select>
+
+    <p class="info-text" data-i18n="delivery_info"></p>
+
+    <div id="totalPrice">$0</div>
+
+    <div class="legal-consent">
+
+    <label class="checkbox-container">
+    <input type="checkbox" id="acceptLegal">
+    <span class="checkmark"></span>
+    <span data-i18n="legal_accept"></span>
+    </label>
+
+    </div>
+
+    <button type="button" id="whatsappBtn" onclick="sendWhatsApp()" disabled data-i18n="btn_whatsapp"></button>
+
+    <!-- BACK BUTTON -->
+    <button type="button" class="back-bottom-btn" onclick="closeForm()" data-i18n="btn_back"></button>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <a href="#" onclick="openLegal()" data-i18n="legal_title">Legal Disclaimer</a>
+</footer>
+
+
+<!-- LEGAL DISCLAIMER MODAL -->
+<div id="legalModal" class="modal hidden">
+  <div class="modal-content">
+
+    <span class="close" onclick="closeLegal()">×</span>
+
+    <h2 data-i18n="legal_title"></h2>
+
+    <div data-i18n="legal_text"></div>
+
+  </div>
+</div>
+
+<script src="app.js"></script>
+
+<script>
+function openLegal() {
+  document.getElementById("legalModal").classList.remove("hidden");
+}
+
+function closeLegal() {
+  document.getElementById("legalModal").classList.add("hidden");
+}
+</script>
+
+
+</body>
+</html>
