@@ -9,9 +9,22 @@ header_line2: "Modern Mobility for Modern Explorers",
 hero_text: "Enjoy a powerful premium vehicle paired with personalized service and attention to detail.",
 
 boutique_title: "Boutique Rental Experience",
-boutique_text: "We pick you up or deliver your vehicle directly to your hotel or accommodation — fully prepared and ready to ride.Explore La Paz at your own pace: quiet, smooth, and effortless. <br><br>Booking is easy: choose your vehicle, select your dates, and send your request — we take care of the rest.",
+boutique_text: `
+Enjoy a premium electric vehicle paired with attentive, personalized service. We can pick you up or deliver your vehicle directly to your hotel or accommodation — fully prepared and ready to ride.
 
-vehicle_question: "Which vehicle should you choose?",
+Each vehicle is thoughtfully equipped for comfort and convenience:
+<br>• Lock
+<br>• Helmet
+<br>• Phone holder
+<br>• Basket (eScooter) or rear rack bag (eBike)
+<br>• Mirror (eBike)
+
+<br><br>Discover La Paz at your own pace: quiet, smooth, and effortless. Cruise along the Malecón, park right in front of museums, parks, and restaurants, ride out to nearby beaches, or take an e-tour to discover the city’s famous murals.
+
+<br><br>Booking is simple: choose your vehicle, select your dates, and send your request. We prepare everything so you can simply enjoy your ride and explore La Paz.
+`,
+
+vehicle_question: "Choose your ride:",
 
 scooter_title: "Electric Scooter",
 scooter_desc: "Powerful urban scooter for quick city exploration.",
@@ -38,7 +51,7 @@ btn_whatsapp: "Send via WhatsApp",
 price_list_title: "Prices (1–7 Days @ 24 hours)",
 
 legal_title: "Legal Disclaimer",
-legal_accept: "I accept the legal conditions",
+legal_accept: "I accept the legal conditions (see Legal Disclaimer below)",
 legal_text:  `
 <p><strong>Rental Conditions</strong></p>
 <p>Minimum age: 18 years. A valid ID or passport is required. Vehicles must be used responsibly and in accordance with local traffic laws.</p>
@@ -70,9 +83,22 @@ header_line2: "Movilidad moderna para exploradores modernos",
 hero_text: "Disfruta de un vehículo potente acompañado de un servicio personalizado.",
 
 boutique_title: "Experiencia de alquiler boutique",
-boutique_text: "Te recogemos o entregamos tu vehículo directamente en tu hotel o alojamiento — completamente preparado y listo para conducir.Explora La Paz a tu propio ritmo: silencioso, suave y sin esfuerzo. <br><br>Reservar es fácil: elige tu vehículo, selecciona tus fechas y envía tu solicitud — nosotros nos encargamos del resto.",
+boutique_text: `
+Disfruta de un vehículo eléctrico premium acompañado de un servicio atento y personalizado. Podemos recogerte o entregar tu vehículo directamente en tu hotel o alojamiento — completamente preparado y listo para usar.
 
-vehicle_question: "¿Qué vehículo quieres elegir?",
+Cada vehículo está cuidadosamente equipado para tu comodidad:
+<br>• Candado
+<br>• Casco
+<br>• Soporte para teléfono
+<br>• Canasta (eScooter) o bolsa trasera (eBike)
+<br>• Espejo (eBike)
+
+<br><br>Descubre La Paz a tu propio ritmo: silencioso, suave y sin esfuerzo. Recorre el Malecón, estaciona justo frente a museos, parques y restaurantes, visita las playas cercanas o realiza un e-tour para descubrir los famosos murales de la ciudad.
+
+<br><br>Reservar es muy fácil: elige tu vehículo, selecciona tus fechas y envía tu solicitud. Nosotros preparamos todo para que simplemente disfrutes tu paseo y explores La Paz.
+`,
+
+vehicle_question: "Elige tu vehículo:",
 
 scooter_title: "Scooter Eléctrico",
 scooter_desc: "Scooter potente para explorar la ciudad rápidamente.",
@@ -99,7 +125,7 @@ btn_whatsapp: "Enviar por WhatsApp",
 price_list_title: "Precios (1–7 días @ 24 horas)",
 
 legal_title: "Aviso legal",
-legal_accept: "Acepto las condiciones legales",
+legal_accept: "Acepto las condiciones legales (ver Aviso Legal abajo) ",
 legal_text: `
 <p><strong>Condiciones de Renta</strong></p>
 <p>Edad mínima: 18 años. Se requiere identificación oficial o pasaporte. Los vehículos deben utilizarse de forma responsable y conforme a las leyes de tránsito.</p>
